@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "order-server": {
+      "command": "java",
+      "args": ["-jar", "/Users/sps/projects/order-server/target/order-server-1.0.0.jar"]
+    }
+  }
+}
